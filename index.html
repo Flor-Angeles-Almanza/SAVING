@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <title>SAVING</title>
+</head>
+<body>
+    <!--HEADER-->
+    <header>
+        <h1>Ahorrador Digital</h1>
+        <nav>
+            <ul>
+                <li><a href="movimientos.html">Movimientos</a></li>
+                <li><a href="registro.html">Historial</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--CONTENIDO PRINCIPAL-->
+    <main>
+        <section class="contenedor">
+
+            <!--DIV PARA INGRESAR DINERO-->
+            <div class="bloque">
+                <h2>Ingresar dinero</h2>
+
+                <label for="cantidad-ingreso">Selecciona una denominación:</label>
+                <select id="cantidad-ingreso">
+                    <option value="1">$1</option>
+                    <option value="2">$2</option>
+                    <option value="5">$5</option>
+                    <option value="10">$10</option>
+                    <option value="20">$20</option>
+                    <option value="50">$50</option>
+                    <option value="100">$100</option>
+                    <option value="200">$200</option>
+                    <option value="500">$500</option>
+                </select>
+
+                <button id="ingresar">Ahorrar</button>
+            </div>
+
+            <!--DIV PARA RETIRAR DINERO-->
+            <div class="bloque">
+                <h2>Retirar dinero</h2>
+
+                <label for="cantidad-retiro">Cantidad a retirar:</label>
+                <input type="number" id="cantidad-retiro" min="1">
+
+                <button id="retirar">Retirar</button>
+
+                <p id="mensaje"></p>
+            </div>
+
+        </section>
+
+        <section class="saldo">
+            <div class="saldo-contenedor"> 
+                <h3>Saldo actual:</h3> 
+                <p id="saldoActual">$0</p> 
+            </div>
+        </section>
+
+        <script src="js/javaScript.js"></script>
+    </main>
+</body>
+</html>
